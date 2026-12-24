@@ -1,37 +1,31 @@
-# Hello, World! 👋
+# Hi, I'm Miguel Herrera
 
-My name is Miguel Herrera, I am currently pursuing the Bachelor of Science on Computer Graphics and System Engineering
-at Universidad Panamericana. I started out programming with python during high school, and ever since I have been quite 
-interested in the possibilities that I could develop with it. Lately I am quite interested in the use of artificial intelligence
-and how the math behind of neural networks makes them work.
+I'm a Software Engineer in Systems & Tooling at **Intel Corporation** (Guadalajara, Mexico), working across low-level systems, hardware validation tooling, and agentic AI workflows.I hold a **B.S. in Systems Engineering** (minors in Computer Graphics and Ethics, 2025) and a **Postgraduate Diploma in Data Science & ML** (2026) from Universidad Panamericana.
 
-## 🔧 Technologies & Tools
+Most of my work revolves around deterministic control, latency, and observability: figuring out what is actually slowing a system down or failing under load, and building clean tooling around it.
 
-I have taken several classes and I have found that I am mainly interested in developing software, backend services and
-data science / machine learning applications. I am currently most familiar with the following:
-- **Programming Languages**: Python, Java, C++, Javascript, Sql, C#
-- **Frameworks**: Flask, Django, Pytorch
-- **Tools**: Git
-- **Libraries**: React, Pandas, Numpy
+## Focus Areas
 
-## 🌱 What I’m Currently Learning
+- **Low-level systems & virtualization:** x86-64 paging and fault handling, Intel TDX guest firmware, custom Linux kernel bring-up, NUMA, and RAS (EDAC/WHEA).
+- **Validation & developer tooling:** Modular Python frameworks (factory/DI patterns), cross-platform stress generation (Linux POSIX signals, Windows `ntdll`), profiling (`py-spy`, `perf`, Valgrind, Intel PCM), and CI/CD pipelines.
+- **Applied & agentic AI:** Multi-agent orchestration and anomaly-analysis workflows (LangGraph, LangChain, FastMCP/MCP, Pydantic), coding-agent harnesses, and technical teaching.
 
-This semester we have learned about ray tracing, and parallel programming has caught my interest. I am now learning in the process
-of learning the Cuda toolkit. On the other hand, I have grasped the basics regarding simple neural network math, and I am now learning
-about pytorch and how to apply it to different areas.
+## Tech Stack
 
-## 🌟 Featured Projects
+- **Languages:** Python, C *(familiar: C++, x86-64 Assembly, Bash, PowerShell)*
+- **Tooling & Infra:** Linux, Git, Pytest, GitHub Actions *(familiar: Azure, OCI)*
+- **Data & AI:** LangGraph, LangChain, FastMCP / MCP, Pydantic, Pandas, NumPy, Scikit-learn
 
-In my profile you will find several projects, some of them where from when I first started coding and are not very interesting, however 
-I feel most proud of the following projects:
+## Selected Projects
 
-- **[Neural Network Guide](https://github.com/herrerpm/Neural-Network)** It is an implementation from the ground up of a neural network, I added a comprehensive guide with several resources on the subject.
-- **[Java RayTracer](https://github.com/herrerpm/RayTracer)**: An implementation of a ray tracer in Java featuring, reflection, refraction, Blinn-Phong and other techniques.
+- **[Java_Compiler](https://github.com/herrerpm/Java_Compiler)** (Java): End-to-end compiler featuring a DFA lexer, recursive-descent parser with error recovery, semantic analysis, IR generation, stack-based VM, and CLI/Swing UIs.
+- **[AllianzStadiumSimulator](https://github.com/herrerpm/AllianzStadiumSimulator)** (Java): Multi-threaded client-server simulation exploring semaphores, bounded buffers, critical sections, cross-machine agent migration, and a live GUI process table.
+- **[Neural-Network](https://github.com/herrerpm/Neural-Network)** (Python): From-scratch neural network implementation (MNIST) paired with a study guide on the underlying math.
+- **[RayTracer](https://github.com/herrerpm/RayTracer)** (Java): Ray tracer implementing reflection, refraction, Blinn-Phong shading, and related rendering techniques.
 
-## 🤝 Let's Connect and Collaborate
-If you're passionate about machine learning, computer graphics, or backend development, I'd love to connect and see how we can learn 
-from each other or work together on a project. Feel free to reach out!
+Outside of work, I teach workshops on agentic AI and systems fundamentals, brew specialty coffee, and spend time hiking.
+
+## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/miguel-herrera-padilla-0994b7246/)
 - [Email](mailto:herrerpm@gmail.com)
-
