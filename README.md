@@ -18,6 +18,7 @@ Most of my work revolves around deterministic control, latency, and observabilit
 
 ## Selected Projects
 
+- **[market-pulse](https://github.com/herrerpm/market-pulse)** (Python): Commercial location intelligence platform analyzing ~225k INEGI DENUE businesses with scikit-learn zone scoring, multilingual semantic embeddings, and a two-step Gemini grounded market-research agent.
 - **[Java_Compiler](https://github.com/herrerpm/Java_Compiler)** (Java): End-to-end compiler featuring a DFA lexer, recursive-descent parser with error recovery, semantic analysis, IR generation, stack-based VM, and CLI/Swing UIs.
 - **[AllianzStadiumSimulator](https://github.com/herrerpm/AllianzStadiumSimulator)** (Java): Multi-threaded client-server simulation exploring semaphores, bounded buffers, critical sections, cross-machine agent migration, and a live GUI process table.
 - **[Neural-Network](https://github.com/herrerpm/Neural-Network)** (Python): From-scratch neural network implementation (MNIST) paired with a study guide on the underlying math.
@@ -28,5 +29,5 @@ Outside of work, I teach workshops on agentic AI and systems fundamentals, brew 
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/miguel-herrera-padilla-0994b7246/)
+- [LinkedIn](https://www.linkedin.com/in/herrerpm/)
 - [Email](mailto:herrerpm@gmail.com)
